@@ -1,0 +1,12 @@
+# OS
+.DS_Store
+._*
+Thumbs.db
+
+# Logisim backups
+*.circ~
+*.circ.bak
+
+# Editor
+*.swp
+*~
